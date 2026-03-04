@@ -1,0 +1,16 @@
+Build Tailwind CSS
+
+In your theme folder, run:
+---------------------------------
+
+npm init -y
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init
+
+After creating package.json create
+------------------------------------------
+Run:
+
+npm run build
+
+Your assets/css/style.css is now ready.
